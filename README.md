@@ -52,7 +52,7 @@ focus:      Machine Learning, Computer Vision & Applied AI
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/samehat12/Remindr">Remindr</a></h3>
-      <p>A memory-anchored iMessage companion for people with dementia that sends personalized reminders and helps caregivers spot signs of confusion or distress, built at HackMIT 2026 with a Linq webhook backend, FastAPI, MongoDB and OpenAI.</p>
+      <p>A personalized iMessage companion for dementia patients, providing memory-based reminders and helping caregivers monitor confusion and distress. </p>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
       <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
       <img src="https://img.shields.io/badge/OpenAI-302b63?style=flat-square" />
@@ -68,11 +68,10 @@ focus:      Machine Learning, Computer Vision & Applied AI
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/samehat12/TESA">TESA</a></h3>
-      <p>An interactive Streamlit app using TTC GTFS and Census data to score transit equity across 158 Toronto neighbourhoods and simulate subway extensions, awarded 2nd Place at the UTTRI TransitData Challenge 2026.</p>
+      <p>A Streamlit app analyzing transit equity across 158 Toronto neighbourhoods using TTC GTFS and Census data. </p>
       <img src="https://img.shields.io/badge/GIS-302b63?style=flat-square" />
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
       <img src="https://img.shields.io/badge/UTTRI-24C6DC?style=flat-square" />
-      <img src="https://img.shields.io/badge/2nd_Place-F4B400?style=flat-square" />
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/samehat12/samehat12.github.io">samehat12.github.io</a></h3>
