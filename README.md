@@ -1,13 +1,68 @@
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=samehat12&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F181138988%3Fv%3D4" alt="samehat12 hero visual" />
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=samehat12&theme=rose&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=samehat12&theme=rose&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=samehat12&theme=rose&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center"><b>Sameha Tasnim</b> · Frontend or full-stack engineer<br/><sub>Industrial Engineering @ UofT</sub></p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=samehat12&limit=5&theme=rose&combine_all_yearly_contributions=true)
+<p align="center"><a href="https://github.com/samehat12">GitHub</a> · <a href="https://www.linkedin.com/in/samehatasnim">Website</a></p>
 
----
-[![](https://visitcount.itsvg.in/api?id=samehat12&icon=0&color=0)](https://visitcount.itsvg.in)
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=samehat12&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F181138988%3Fv%3D4" alt="samehat12 projects visual" />
+</p>
+
+- [EyeDentify](https://github.com/samehat12/EyeDentify) · ★ 0 — Eye Disease Classification with Machine Learning on OCT Imaging Data
+- [TESA](https://github.com/samehat12/TESA) · ★ 0
+- [truely.](https://github.com/samehat12/truely.) · ★ 0 — truely. is an AI-powered communication coach that uses local webcam analysis to learn your behaviora
+- [Remindr](https://github.com/samehat12/Remindr) · ★ 0 — HackMIT 2026 
+- [samehat12.github.io](https://github.com/samehat12/samehat12.github.io) · ★ 0
+- [filtered-GAN-data-augmentation](https://github.com/samehat12/filtered-GAN-data-augmentation) · ★ 0
+
+</details>
+
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=samehat12&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F181138988%3Fv%3D4" alt="samehat12 stack visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
+
+<b>7</b> public repositories, <b>0</b> stars, <b>71</b> contributions in the last year, a longest streak of <b>3</b> days and <b>1</b> followers.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=samehat12&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F181138988%3Fv%3D4" alt="samehat12 stats visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=samehat12&theme=neon" alt="samehat12 contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=samehat12&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F181138988%3Fv%3D4" alt="samehat12 social visual" />
+</p>
+
+</details>
+
+<p align="center"><sub>Sameha Tasnim · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
